@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Product Options &amp; Paid Add-ons</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fafaf8;
+      --surface: #ffffff;
+      --text: #171717;
+      --muted: #525252;
+      --border: #e5e5e2;
+      --link: #1f4acc;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 48px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 40px 44px;
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    h2 { font-size: 18px; margin: 28px 0 8px; }
+    p, li { font-size: 15px; color: var(--muted); }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .updated { font-size: 14px; color: var(--muted); margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="updated">App: Product Options &amp; Paid Add-ons · Effective Date: December 27, 2026</p>
+
+    <p>
+      This Privacy Policy explains how <strong>Product Options &amp; Paid Add-ons</strong> ("the
+      App"), developed by Cloud Stone, processes data when installed on a Wix website.
+    </p>
+
+    <h2>1. Where Data Is Stored</h2>
+    <p>
+      The App runs natively on the Wix platform and does not operate an external database, ad
+      network, or third-party tracking service. All data created through the App is stored inside
+      the site owner's Wix account using Wix-managed infrastructure:
+    </p>
+    <ul>
+      <li><strong>Option Sets</strong> — field definitions, choices, conditional rules, pricing rules, and styling settings stored in the site's Wix CMS collection (<code>@shixdev/product-options/option-sets</code>).</li>
+      <li><strong>Cart &amp; Order Customizations</strong> — selected customization summaries, option values, cart/order/line-item identifiers, and calculated add-on fees stored in <code>@shixdev/product-options/order-customizations</code> for order fulfillment.</li>
+      <li><strong>Customer-Uploaded Files</strong> — artwork or documents uploaded by shoppers during product customization are stored in the site's Wix Media Manager, with file metadata (file name, MIME type, dimensions, byte size, and URL) recorded in <code>@shixdev/product-options/custom-uploads</code>.</li>
+    </ul>
+
+    <h2>2. App Instance &amp; Billing Information</h2>
+    <p>
+      To identify your site installation and display your active subscription tier, the App reads
+      standard Wix app instance metadata (such as <code>instanceId</code>, subscription status, and
+      <code>packageName</code>) via Wix's official App Management API. Subscription payments and
+      invoicing are processed solely by Wix Billing.
+    </p>
+
+    <h2>3. Tracking, Cookies &amp; Third-Party Sharing</h2>
+    <ul>
+      <li>The App does not set advertising or tracking cookies.</li>
+      <li>The App does not sell, rent, or transfer merchant or shopper data to third parties.</li>
+      <li>When Wix AI Assistant (Aria) tools are enabled on a site, tool calls run directly against that site's own Wix CMS collections with the site collaborator's authorization.</li>
+    </ul>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>
+      Merchants can delete individual option sets directly in the App Dashboard at any time, or
+      manage customization and upload records directly inside Wix CMS and Wix Media Manager.
+      Uninstalling the App removes the App's access to the site.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      For privacy questions or data requests, email
+      <a href="mailto:cloudinstone@gmail.com">cloudinstone@gmail.com</a>.
+    </p>
+
+    <p style="margin-top: 28px;"><a href="../index.html">&larr; Back to Cloud Stone</a></p>
+  </main>
+</body>
+</html>
